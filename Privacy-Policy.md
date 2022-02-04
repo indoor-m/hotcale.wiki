@@ -1,1 +1,1 @@
-aa
+- Hotcale sends it externally for the notification function.
